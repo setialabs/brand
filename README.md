@@ -53,9 +53,9 @@ Logo basics: keep clear space of ¼ the symbol's height on every side, don't use
 (switch to the small version), and don't stretch, recolour or rearrange the logo.
 See [DESIGN.md §6](DESIGN.md#6-logo-terrain) for the full rules.
 
-## Licence
+## License
 
 The SetiaLabs name and logo are **not** open source. All rights reserved; see [LICENSE.md](LICENSE.md) for what
-you may and may not do. The colour values and code snippets in DESIGN.md are free to reuse under the MIT licence.
+you may and may not do. The colour values and code snippets in DESIGN.md are free to reuse under the MIT license.
 
 Questions or permission requests: hello@setialabs.dev

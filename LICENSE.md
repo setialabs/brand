@@ -3,7 +3,7 @@
 Copyright © 2026 Don Setiawan. All rights reserved.
 
 The SetiaLabs name, logo, symbol and wordmark in this repository are the property of Don Setiawan.
-They are not licensed under any open-source or Creative Commons licence.
+They are not licensed under any open-source or Creative Commons license.
 
 ## You may
 
@@ -21,7 +21,7 @@ They are not licensed under any open-source or Creative Commons licence.
 ## Not covered by this notice
 
 - The colour values, type scale and the CSS, JSON and Python token snippets in DESIGN.md may be freely reused
-  under the MIT licence:
+  under the MIT license:
 
   > MIT License
   >
