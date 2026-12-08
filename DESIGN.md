@@ -1,6 +1,6 @@
 # SetiaLabs Design System
 
-> Software you can count on.
+> Software you can count on. By Don Setiawan.
 
 This document defines the visual identity of **SetiaLabs**, Don Setiawan's personal brand for content and portfolio work. Use it as the single source of truth for websites, thumbnails, slides, social graphics and data visuals.
 

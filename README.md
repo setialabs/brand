@@ -6,7 +6,7 @@
 
 # SetiaLabs brand
 
-**Software you can count on, for science and for business.**
+**Software you can count on. By Don Setiawan.**
 
 This repository holds the official SetiaLabs identity: logo files, web icons and the design system
 (colour, typography, accessibility and usage rules). For the full guidelines, read [DESIGN.md](DESIGN.md).
