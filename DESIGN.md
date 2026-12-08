@@ -15,7 +15,7 @@ _Last updated: 2026-12-08_
 | **Name** | SetiaLabs (always camel case: capital S, capital L) |
 | **Meaning** | *Setia* means "loyal" in Indonesian; *Setiawan* means "a loyal person." |
 | **Promise** | Dependable software. |
-| **Positioning** | I'm Don, a research software engineer and co-founder of BitBarrel. At SetiaLabs, I share how to build software you can count on. |
+| **Positioning** | I'm Don, a research software engineer and co-founder of BitBarrel. SetiaLabs is where I share how to build dependable software. |
 | **Personality** | Clear, calm, practical, honest |
 | **Relationship to BitBarrel** | SetiaLabs is the personal brand; BitBarrel is the company. Keep them visually distinct but compatible side by side. |
 
