@@ -339,6 +339,7 @@ Master files are in `logo/master/`; one-colour exports are in `logo/lockups/` an
 | `setialabs-symbol-small.svg` | **Small-size cut** (two heavier rings, larger peak): 16–40 px, favicons, tiny avatars |
 | `setialabs-symbol-on-tile.svg` | App icon and avatar art on a Deep sea rounded tile |
 | `setialabs-wordmark.svg` | Name only, when the symbol appears elsewhere on the same page |
+| `png/setialabs-logo-substack.png` | Substack publication logo: the app-icon art on a full Deep sea square with no rounded corners, because Substack rounds the image itself |
 | `png/setialabs-wordmark-substack.png`, `png/setialabs-wordmark-reversed-substack.png` | Substack header wordmark: transparent for a light header, or reversed on a rounded Deep sea panel for any header |
 | `*-reversed.svg` | Dark backgrounds: Paper lines (slightly thinner to offset glow), Turmeric peak, "Labs" in Turmeric |
 | `lockups/*-black/-white/-mono-0f4c5c.svg`, `symbol/*-black/-white/-mono-*.svg` | One-colour printing, engraving, embroidery, watermarks |
@@ -416,3 +417,4 @@ Copy the files from `web/` to your site's root and add this to `<head>`:
 | 2026-12-07 | Typography set: Plus Jakarta Sans (headings, body) + JetBrains Mono (code); type scale and setup added. |
 | 2026-12-08 | Logo "Terrain" finalised: versions, colour, clear space, minimum sizes, don'ts and web setup added. |
 | 2026-12-08 | Substack header wordmarks added; the reversed one on a rounded Deep sea panel is an approved exception to the "no other shapes" rule. |
+| 2026-12-08 | Square Substack logo added; stacked logo trimmed to remove empty space below the wordmark; clipped "S" fixed in the wordmark files. |

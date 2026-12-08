@@ -19,7 +19,7 @@ turmeric summit: steady ground you can build on.
 | Folder | Contents |
 |---|---|
 | [`logo/master/`](logo/master/) | Master SVGs: horizontal, stacked, symbol, small-size symbol, wordmark, app-icon tile, each with a reversed version for dark backgrounds |
-| [`logo/png/`](logo/png/) | Ready-to-use PNGs of the main logos, a 1024 px avatar and the Substack header wordmarks |
+| [`logo/png/`](logo/png/) | Ready-to-use PNGs of the main logos, a 1024 px avatar, and the Substack logo and header wordmarks |
 | [`logo/lockups/`](logo/lockups/) | One-colour lockups: black, white and Deep sea |
 | [`logo/symbol/`](logo/symbol/) | One-colour symbols, square, favicon and app-icon versions, as SVG and PNG |
 | [`web/`](web/) | Favicons, Apple and Android icons, `site.webmanifest` and `head-snippet.html` |
@@ -32,6 +32,7 @@ turmeric summit: steady ground you can build on.
 | The logo on a light background | `logo/master/setialabs-horizontal.svg` |
 | The logo on a dark background | `logo/master/setialabs-horizontal-reversed.svg` |
 | A profile picture / avatar | `logo/png/setialabs-avatar-1024.png` |
+| The Substack publication logo | `logo/png/setialabs-logo-substack.png` (square, colour to every corner) |
 | The Substack header wordmark, light header | `logo/png/setialabs-wordmark-substack.png` |
 | The Substack header wordmark, any header | `logo/png/setialabs-wordmark-reversed-substack.png` (on a Deep sea panel) |
 | A tiny icon (16–40 px) | `logo/master/setialabs-symbol-small.svg` |
