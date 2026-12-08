@@ -339,6 +339,7 @@ Master files are in `logo/master/`; one-colour exports are in `logo/lockups/` an
 | `setialabs-symbol-small.svg` | **Small-size cut** (two heavier rings, larger peak): 16–40 px, favicons, tiny avatars |
 | `setialabs-symbol-on-tile.svg` | App icon and avatar art on a Deep sea rounded tile |
 | `setialabs-wordmark.svg` | Name only, when the symbol appears elsewhere on the same page |
+| `png/setialabs-wordmark-substack.png`, `png/setialabs-wordmark-reversed-substack.png` | Substack header wordmark: transparent for a light header, or reversed on a rounded Deep sea panel for any header |
 | `*-reversed.svg` | Dark backgrounds: Paper lines (slightly thinner to offset glow), Turmeric peak, "Labs" in Turmeric |
 | `lockups/*-black/-white/-mono-0f4c5c.svg`, `symbol/*-black/-white/-mono-*.svg` | One-colour printing, engraving, embroidery, watermarks |
 
@@ -391,7 +392,7 @@ Below 40 px, always switch to the small cut. The three thin lines of the full sy
 - Don't add or remove contour lines (except by using the supplied small cut).
 - Don't retype the wordmark in another font or change the two-tone split.
 - Don't put the full symbol below 40 px.
-- Don't place the logo inside another shape (except the supplied app-icon tile).
+- Don't place the logo inside another shape. The only exceptions are the supplied app-icon tile and the supplied Substack header wordmark, which sits on a rounded Deep sea panel so it reads on both light and dark headers.
 
 ### 6.8 Web setup
 
@@ -414,3 +415,4 @@ Copy the files from `web/` to your site's root and add this to `<head>`:
 | 2026-12-07 | Initial palette "Deep sea + turmeric" defined; Deep sage added for accessible secondary text. |
 | 2026-12-07 | Typography set: Plus Jakarta Sans (headings, body) + JetBrains Mono (code); type scale and setup added. |
 | 2026-12-08 | Logo "Terrain" finalised: versions, colour, clear space, minimum sizes, don'ts and web setup added. |
+| 2026-12-08 | Substack header wordmarks added; the reversed one on a rounded Deep sea panel is an approved exception to the "no other shapes" rule. |
