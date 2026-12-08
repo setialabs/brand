@@ -1,4 +1,8 @@
-<img src="logo/master/setialabs-horizontal.svg" alt="SetiaLabs" height="64">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="logo/master/setialabs-horizontal-reversed.svg">
+  <source media="(prefers-color-scheme: light)" srcset="logo/master/setialabs-horizontal.svg">
+  <img src="logo/master/setialabs-horizontal.svg" alt="SetiaLabs" height="64">
+</picture>
 
 # SetiaLabs brand
 
